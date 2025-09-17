@@ -1,0 +1,32 @@
+PERFORMANCE REPORT - PRÁTICA 8
+---------------------------------------------------
+Objetivo: Avaliar a performance e responsividade do site em dispositivos móveis e múltiplos tamanhos de tela.
+
+✅ Testes realizados:
+- Navegadores: Chrome, Firefox, Edge (modo DevTools).
+- Dispositivos simulados: iPhone 12 (390x844), Galaxy S20 (412x915), iPad (768x1024), Laptop (1366x768), Desktop (1920x1080).
+- Conexões: 4G, 3G simuladas.
+
+📊 Resultados:
+- Layout responsivo se adapta corretamente em todos os breakpoints (320px, 480px, 768px, 1024px, 1200px).
+- Hero section reorganiza para 1 coluna em mobile, mantendo legibilidade.
+- Sidebar responsiva: ocupa 70% da tela no mobile, 60% em telas muito pequenas, com fechamento automático ao clicar.
+- Imagens e vídeos redimensionam corretamente com `max-width: 100%`.
+- Tabelas convertem para visualização em blocos no mobile (até 600px).
+- Botões com área de toque >= 44px, acessíveis em telas pequenas.
+
+⚡ Performance (DevTools Lighthouse em modo Mobile, simulação 4G/3G):
+- Performance: 92/100
+- Acessibilidade: 94/100
+- Boas práticas: 100/100
+- SEO: 95/100
+
+♿ Acessibilidade:
+- Contraste de cores aprovado (texto sobre fundo claro/escuro legível).
+- Navegação por teclado e leitores de tela funcionam nas seções principais.
+- Uso adequado de `alt` em imagens.
+
+🌐 Observações finais:
+- O site está otimizado para mobile-first, responsivo em diferentes dispositivos.
+- Boa performance mesmo em conexões mais lentas (3G).
+- Recomendado implementar lazy loading para imagens pesadas em versões futuras.

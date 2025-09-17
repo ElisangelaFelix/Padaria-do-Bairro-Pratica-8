@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Padaria do Bairro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="topo">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+<!-- Botão hambúrguer (mobile) -->
+<input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox" />
+<label for="menu-toggle" class="menu-toggle" aria-label="Abrir menu">☰</label>
+
+<!-- Sidebar -->
+<aside class="sidebar" id="sidebar">
+  <label for="menu-toggle" class="close-btn" aria-label="Fechar menu">&times;</label>
+  <nav class="sidebar-nav">
+    <a href="#hero">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</aside>
+      
+      <img src="images/logo/padaria-do-bairro.jpeg" alt="Logo" class="logo"/>
+      <a href="#" class="brand">Padaria do Bairro</a>
+
+      <nav class="nav">
+        <a href="#hero" class="nav-link">Início</a>
+        <a href="#produtos" class="nav-link">Produtos</a>
+        <a href="#sobre" class="nav-link">Sobre nós</a>
+        <a href="#depoimentos" class="nav-link">Depoimentos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <h1>Bem-vindo à Padaria do Bairro</h1>
+        <p>Tradição, sabor e qualidade bem pertinho de você.</p>
+        <a href="#produtos" class="btn comprar">Ver Produtos</a>
+      </div>
+      <div class="hero-img">
+        <img src="images/ambiente/Fachada.png" alt="Padaria do Bairro">
+      </div>
+    </section>
+
+    <!-- Filtros -->
+     <section id="produtos" class="section">
+     <div class="container">
+
+     <div class="filters">
+      <input type="radio" id="tab-todos" name="filtro" checked>
+      <label for="tab-todos" class="chip">Todos</label>
+
+      <input type="radio" id="tab-paes" name="filtro">
+      <label for="tab-paes" class="chip">Pães</label>
+
+      <input type="radio" id="tab-doces" name="filtro">
+      <label for="tab-doces" class="chip">Doces</label>
+
+      <input type="radio" id="tab-salgados" name="filtro">
+      <label for="tab-salgados" class="chip">Salgados</label>
+
+      <input type="radio" id="tab-bebidas" name="filtro">
+      <label for="tab-bebidas" class="chip">Bebidas</label>
+    </div>
+
+
+      <!-- Cabeçalho de Produtos -->
+    <div class="produtos-header">
+      <h2>Nossos Produtos</h2>
+      <p>Selecionados com ingredientes de qualidade, feitos com carinho.</p>
+      <hr>
+    </div>
+        
+          <!-- Cards dos produtos -->
+        <div class="produtos">
+    <article class="card paes">
+  <div class="card-img">
+    <span class="badge green">Promoção</span>
+    <img src="images/produto/pao-frances.png" alt="Pão Francês">
+    <span class="card-overlay">Crocante por fora, macio por dentro.</span>
+    </div>
+    <div class="card-body">
+    <h3>Pão Francês</h3>
+    <p>Fermentação natural de 24h.</p>
+    <div class="card-actions">
+      <a href="#modal-pao" class="btn comprar">Comprar</a>
+      <a href="#!" class="btn info">Saiba mais</a>
+    </div>
+  </div>
+</article>
+
+    <article class="card paes">
+      <div class="card-img">
+      <img src="images/produto/pao-de-acucar.png" alt="Pão de Açúcar">
+      <span class="card-overlay">Com casquinha doce e macia.</span>
+      </div>
+      <div class="card-body">
+      <h3>Pão de Açúcar</h3>
+      <p>Textura leve e macia.</p>
+      <div class="card-actions">
+        <a href="#modal-pao-doce" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+
+    <article class="card salgados">
+      <div class="card-img">
+      <img src="images/produto/croissant.png" alt="Croissant">
+      <span class="card-overlay">Camadas perfeitas, leves e douradas.</span>
+      </div>
+      <div class="card-body">
+      <h3>Croissant</h3>
+      <p>Massa folhada e leve.</p>
+      <div class="card-actions">
+        <a href="#modal-croissant" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+
+     <article class="card bebidas">
+      <div class="card-img">
+      <img src="images/produto/café.jpg" alt="Café">
+      <span class="card-overlay">Café quentinho para começar o dia bem.</span>
+      </div>
+     <div class="card-body">
+      <h3>Café</h3>
+      <p>Grãos selecionados.</p>
+      <div class="card-actions">
+        <a href="#modal-cafe" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+
+   <article class="card salgados">
+      <div class="card-img">
+      <span class="badge red">Promoção</span>
+      <img src="images/produto/pao-de-queijo.png" alt="Pão de Queijo">
+      <span class="card-overlay">Macio por dentro, crocante por fora.</span>
+      </div>
+      <div class="card-body">
+      <h3>Pão de Queijo</h3>
+      <p>Tradicional receita mineira.</p>
+      <div class="card-actions">
+        <a href="#modal-pao-de-queijo" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+
+      <article class="card doces">
+      <div class="card-img">
+      <img src="images/produto/sonho-de-creme.png" alt="sonho">
+      <span class="card-overlay">Recheio generoso e massa fresquinha.</span>
+      </div>
+      <div class="card-body">
+      <h3>Sonho de Creme</h3>
+      <p>Deliciosamente macio, com toque de açúcar.</p>
+      <div class="card-actions">
+        <a href="#modal-sonho" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+
+    <article class="card doces">
+      <div class="card-img">
+      <img src="images/produto/donut.png" alt="Donut">
+      <span class="card-overlay">Massa fofinha e açucarada.</span>
+      </div>
+      <div class="card-body">
+      <h3>Donut Gourmet</h3>
+      <p>Cobertura de chocolate e granulado.</p>
+      <div class="card-actions">
+        <a href="#modal-donut" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+
+    <article class="card salgados"> 
+      <div class="card-img">
+      <img src="images/produto/torta.png" alt="Torta de Frango">
+      <span class="card-overlay">Recheio cremoso e massa leve.</span>
+      </div>
+      <div class="card-body">
+      <h3>Torta de Frango</h3>
+      <p>Massa amanteigada e recheio caseiro.</p>
+      <div class="card-actions">
+        <a href="#modal-torta" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+
+    <article class="card bebidas">
+      <div class="card-img">
+      <img src="images/produto/Sucos.jpg" alt="Sucos Naturais">
+      <span class="card-overlay">Frutas Selecionadas.</span>
+      </div>
+     <div class="card-body">
+      <h3>Sucos Naturais</h3>
+      <p>Laranja, Manga, Morango, Limão, Abacaxi, Goiaba...</p>
+      <div class="card-actions">
+        <a href="#modal-sucos" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card doces">
+      <div class="card-img">
+      <img src="images/produto/bolo-de-festa.png" alt="Bolo de Morango">
+      <span class="card-overlay">Perfeito para celebrar momentos especiais.</span>
+      </div>
+      <div class="card-body">
+      <h3>Bolo para Festa</h3>
+      <p>Massa leve, recheio cremoso e cobertura artesanal.</p>
+      <div class="card-actions">
+        <a href="#modal-bolo" class="btn comprar">Comprar</a>
+        <a href="#!" class="btn info">Saiba mais</a>
+      </div>
+    </div>
+  </article>
+     </div>
+  </div>
+</section>
+
+    <!-- Modais -->
+   <div id="modal-pao" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Pão Francês</strong></p>
+      <p>Preço: R$ 0,80un</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="modal-pao-doce" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Pão de Açúcar</strong></p>
+      <p>Preço: R$ 1,20un</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+    <div id="modal-croissant" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Croissant</strong></p>
+      <p>Preço: R$ 6,00un</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="modal-cafe" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Café</strong></p>
+      <p>Preço: R$ 3,00</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+   <div id="modal-pao-de-queijo" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Pão de Queijo</strong></p>
+      <p>Preço: R$ 5,90gr</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+ <div id="modal-sonho" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Sonho de Creme</strong></p>
+      <p>Preço: R$ 5,00un</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="modal-donut" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Donut Gourmet</strong></p>
+      <p>Preço: R$ 8,00un</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="modal-torta" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Torta de Frango</strong></p>
+      <p>Preço: R$ 15,00</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="modal-sucos" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Sucos Naturais</strong></p>
+      <p>Preço: R$ 5,00</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="modal-bolo" class="modal">
+    <div class="modal-content">
+      <a href="#!" class="modal-close">&times;</a>
+      <h3>Finalizar compra</h3>
+      <p>Produto: <strong>Bolo para Festa</strong></p>
+      <p>Preço: R$ 50,00kg</p>
+      <form>
+        <label>Nome <input type="text" required></label><br><br>
+        <label>Qtd <input type="number" value="1" min="1"></label><br><br>
+        <button class="btn comprar">Enviar pedido</button>
+      </form>
+    </div>
+  </div>
+<br>
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="depoimentos-header">
+      <div class="container">
+        <h2>O que nossos clientes dizem</h2>
+        <div class="depoimentos">
+          <div class="depoimento">
+            <img src="images/depoimentos/70f5c3f9-7240-4842-b509-b82b86ef9477.png" alt="João Silva">
+            <p>"O melhor pão francês da região, fresquinho toda manhã!"</p>
+            <span>- João Silva</span>
+          </div>
+          <div class="depoimento">
+            <img src="images/depoimentos/a4a2d64c-27ff-4c0d-a5b7-c2e829cddbcb.png" alt="Maria Oliveira">
+            <p>"Atendimento maravilhoso e doces irresistíveis."</p>
+            <span>- Maria Oliveira</span>
+          </div>
+          <div class="depoimento">
+            <img src="images/depoimentos/3db06b6e-d070-42d3-a886-e21e5a683ec5.png" alt="Carlos Pereira">
+            <p>"Sempre que posso passo aqui para tomar um café."</p>
+            <span>- Carlos Pereira</span>
+          </div>
+        </div>
+      </div>
+    </section>
+<br>
+    <!-- Sobre nós -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2>Sobre nós</h2>
+        <p>A Padaria do Bairro foi fundada em 2015 com o objetivo de oferecer produtos frescos e de alta qualidade para a comunidade local.</p>
+      </div>
+      <!-- integração de video -->
+         <section class="video">
+        <video controls width="400">
+            <source src="videos/video-institucional.mp4" type="video/mp4">
+        </video>
+       </section>
+    </section>
+  </main>
+
+   <!-- Rodapé - Informações de Contato e créditos -->
+  <footer id="contato" class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <h4>🏠Endereço</h4>
+         <ul class="footer-list">
+        <li>Rua das Delicias, 123 - Centro</li>
+        <li>São Paulo - SP</li>
+        </ul>
+      </div>
+      <div>
+        <h4>📞Contato</h4>
+        <ul class="footer-list">
+          <li><a href="tel:+5511999999999">Telefone: (11) 1234-5678</a></li>
+          <li><a href="mailto:padariadobairro@deliciais.com.br">Email: padariadobairro@deliciais.com.br</a></li>
+          </ul>
+      </div>
+      <div>
+        <h4>🕗Horario de Funcionamento</h4>
+        <ul class="footer-list">
+          <li>Segunda a Sabado: 7h00 às 22h00</li>
+          <li>Domingos e Feriados: 8h00 às 15h00</li>
+         </ul>
+      </div>
+    </div>
+  <br><p>&copy; 2025 Padaria do Bairro. Todos os direitos reservados.</p>
+</footer>
+
+  <!-- Botões fixos -->
+ <div class="btn-fixed">
+  <!-- Botão Voltar ao Topo -->
+  <button id="back-to-top" class="back-to-top btn-floating" aria-label="Voltar ao topo">
+    ⬆ Voltar ao topo
+  </button>
+
+  <!-- Botão WhatsApp -->
+  <a href="https://www.whatsapp.com/" class="btn-whatsapp btn-floating" target="_blank" rel="noopener">
+    WhatsApp
+  </a>
+</div>
+
+<script>
+  const botaoTopo = document.getElementById("back-to-top");
+
+  // Mostrar o botão ao rolar
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      botaoTopo.classList.add("show");
+    } else {
+      botaoTopo.classList.remove("show");
+    }
+  });
+
+  // Comportamento ao clicar (rolar suavemente ao topo)
+  botaoTopo.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+</body>
+</html>
